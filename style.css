@@ -1,0 +1,209 @@
+header{
+  background: linear-gradient(whitesmoke 40%,transparent 50%);
+  padding: 2px;
+  font-family:Times New Roman ;
+  box-shadow: 10px 10px 5px #555555,
+              -10px -10px 5px #cccccc;
+              
+}
+body{
+  text-align: center;
+  background-image: url('IMG-20251001-WA0002.jpg');
+  background-size: 180%;
+}
+footer{
+  background:white ;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+select{
+  padding: 10px;
+  width:80% ;
+  border: none;
+  border-radius:50px;
+}
+textarea{
+  width:80%;
+}
+button{
+  background:brown;
+  padding: 10px;
+  border-radius: 5px;
+  width: 80%;
+  font-weight: bold;
+  font-size: 10px;
+  border: none;
+box-shadow: 0px 0px 10px 3px antiquewhite, 0px 0px 20px 1px white;
+}
+button:hover{
+background: antiquewhite;
+}
+textarea{
+  height: 200px;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  background: antiquewhite;
+  box-shadow: 0px 0px 10px 5px antiquewhite, 0px 0px 20px 1px brown;
+  width: 80%;
+}
+#calcu{
+  padding-top: 10px;
+  background:transparent ;
+box-shadow: 0px 0px 1px 1px antiquewhite, 0px 0px 20px 1px white;
+border-radius: 30px;
+}
+section{
+  background: transparent;
+  box-shadow: 0px 0px 10px 5px antiquewhite, 0px 0px 20px 1px white;
+  width: 80%;
+  margin: auto;
+}
+header {
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  height: 50px;
+}
+
+.links {
+  background-color: white;
+  padding: 2px;
+  display: flex;
+  gap: 20px;
+  font-weight: bold;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+}
+
+.title {
+  background-color: transparent;
+  color: white;
+  padding: 2px;
+  margin: 0;
+}
+.loader-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.loader {
+  border: 8px solid #f3f3f3;
+  border-top: 8px solid #3498db;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 2s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+#load{
+  font-weight:bold;
+  color: antiquewhite;
+}
+.animated-text {
+  animation: color-change 3s infinite;
+  font-size: 24px;
+  text-align: center;
+}
+
+@keyframes color-change {
+  0% { color: #3498db; }
+  50% { color: #f1c40f; }
+  100% { color: #3498db; }
+}
+#know{
+  background: goldenrod;
+  color: antiquewhite;
+  font-weight:bold;
+  padding: 10px;
+  border-radius: 10px;
+}
+input{
+  box-shadow: 0px 0px 10px 5px antiquewhite, 0px 0px 20px 1px white;
+  width: 80%;
+  border-radius: 20px;
+  padding:5px ;
+  border: none;
+}
+
+#loginForm {
+    background: transparent;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 5px antiquewhite, 0px 0px 20px 1px white;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border:none;
+    border-radius: 4px;
+    box-sizing: border-box;
+box-shadow: 0px 0px 10px 5px antiquewhite, 0px 0px 20px 1px white;
+}
+
+.password-container {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.password-container input {
+    margin-bottom: 0; 
+    padding-right: 40px; 
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+content://com.android.externalstorage.documents/tree/primary%3AAndroid%2FAI%20Maths%20Practice%20::primary:Android/AI Maths Practice /style.css    cursor: pointer;
+    user-select: none;
+    font-size: 18px; /* Size for the eye icon */
+    color: #555;
+}
+
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}

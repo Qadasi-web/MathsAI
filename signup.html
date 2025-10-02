@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        /* Basic Styling for the Form */
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('IMG-20251001-WA0002.jpg');
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            box-shadow: 0px 0px 10px 3px antiquewhite, 0px 0px 20px 1px white;
+        }
+
+        .signup-container {
+            background-color: transparent;
+            padding: 30px;
+            border-radius: 8px;
+                        box-shadow: 0px 0px 10px 30px antiquewhite, 0px 0px 20px 1px white;
+            width: 350px;
+        }
+
+        h2 {
+            text-align: center;
+            color: antiquewhite;
+            margin-bottom: 25px;
+            font-weight:bold;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            box-sizing: border-box; 
+            font-size: 16px;
+            background: antiquewhite;
+        }
+
+        /* Password Field Specific Styles */
+        .password-container {
+            position: relative;
+        }
+
+        .toggle-password {
+            position: absolute;
+            top: 50%;
+            right: 10px;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #999;
+            font-size: 1.1em;
+            transition: color 0.2s;
+        }
+
+        .toggle-password:hover {
+            color: #333;
+        }
+
+        /* Submit Button Style */
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: transparent;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Login Link Style */
+        .login-link {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .login-link a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+        
+    </style>
+</head>
+<body>
+   
+    <div class="signup-container">
+        <h2>Create an Account</h2>
+        <form action="/submit-signup" method="POST">
+            
+            <div class="input-group">
+                <input type="text" id="username" name="username" placeholder="Your name"required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+            </div>
+
+            <div class="input-group">
+                <div class="password-container">
+                    <input type="password" id="password" name="password" placeholder="Your password"required>
+                    <span class="toggle-password" onclick="togglePasswordVisibility()">
+                        <i id="eye-icon" class="fas fa-eye"></i>
+                    </span>
+                </div>
+            </div>
+
+            <button type="submit">Sign Up</button>
+            
+        </form>
+
+        <div class="login-link">
+            Already have an account? <a href="login.html">Log In</a> </div>
+    </div>
+
+    <script src="script.js">
+    </script>
+
+</body>
+</html>

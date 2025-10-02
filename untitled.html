@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <title>w.w.w.Umthombo.ac.za</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+  <nav class="links">
+    <a href="feed.html">FEEDBACK</a>             
+    <a href="index.html">HOME</a>
+    <a href="contacts.html">CONTACT US</a>
+  </nav>
+  <h1 class="title">UMTHOMBO</h1>
+</header>
+<br><br><br><br>
+    <div id="calcu">
+      <section>
+<h2>Select a topic</h2>
+</section>
+<select id="choose" onchange="generateProblem()">
+  <option value="Select">--Select Topic--</option>
+  <option for="Algebra">Algebra</option>
+  <option for="Sequences&series">Sequences & Series</option>
+  <option for="Functions">Functions</option>
+  <option for="Analytical Geometry">Analytical Geometry</option>
+  <option for="Differencial Calculus">Differencial Calculus</option>
+    <option for="Trigonometry">Trigonometry</option>
+  <option for="Probability&stats">Probability and statistics</option>
+  <option for="Financial mathematics">Financial mathematics</option>
+</select>
+<section>
+<h2>User answer</h2>
+</section>
+<textarea id="answer" placeholder="Your answer here..."></textarea><br><br><br>
+            <button onclick="checkAnswer()">Submit Answer</button><br><br>
+            <button onclick="generateProblem()">New Problem</button><br><br>
+                        <div id="feedback-area" class="feedback"></div>
+        </div>
+</div><br><br><br><br><br><br><br>
+<footer><p>@Qadasi-web 2025</p></footer>
+  </body>
+</html>
